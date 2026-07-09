@@ -1,0 +1,1 @@
+This repository contains the data and R code for the article 'Multilevel modelling of double-sampled clustered social networks with individual-level data on between-cluster ties' by Fiona Steele, Justin Weltz, Eleanor A. Power and Jeremy Koster.
