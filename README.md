@@ -2,4 +2,6 @@ This repository contains the data and R code for the article 'Multilevel modelli
 
 - **nic_alldata.csv** contains data from a network survey conducted in a rural community in Nicaragua by Jeremy Koster.  Further details can be found in: Koster, J. (2018). Family ties: the multilevel effects of households and kinship on the networks of
 individuals. *Royal Society Open Science*, 5(172159).
-- Add R code
+- **srm2lev.stan** is the Stan code for fitting the multilevel social relations model to the double-sampled network
+- **srm2lev_Stan.R** prepares the data for analysis and fits the model via the rstan package
+- **srm2lev_Stan_postestimation.R** computes posterior summaries from the MCMC chains, including the model parameters, variance partitioning coefficients and model-implied correlations
